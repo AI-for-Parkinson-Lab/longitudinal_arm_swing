@@ -96,6 +96,9 @@ PROPARK_CLINICAL_COL_RENAME = {
     'UPDRS317b': 'updrs_3_17b',
     'UPDRS317c': 'updrs_3_17c',
     'UPDRS317d': 'updrs_3_17d',
+    'UPDRS I Total': 'updrs_1_total',
+    'UPDRS II Total': 'updrs_2_total',
+    'UPDRS III Total': 'updrs_3_total',
     'HoehnYahr': 'hoehn_yahr',
     'Handedness (1 = r,2 = l, 3 = geen voorkeur)': 'dominant_side'  # 1 = right, 2 = left, 3 = no preference
 }
