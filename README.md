@@ -12,6 +12,9 @@ and improve readability:
 * `5.srm.ipynb`: Longitudinal evaluation of extracted digital measures;
 * `6.regression.ipynb`: Assessment of the effects of medication (and its adverse effects such as dyskinesia) on (un)observed changes in digital measures;
 
+### Notebooks behind the published numbers
+The paper was assembled from two analysis states. The longitudinal results (SRMs) come from the notebooks above. The cross-sectional results (Table 1, Table 2, correlations between digital measures), the Table 3 statistics and Fig. 7 come from an October 2025 run, kept with its outputs in `notebooks/paper_oct2025/`. Each cell that produces a paper item is marked with a line starting with "Paper:". That folder's `README.md` lists where each table and figure is, explains the 264 vs 294 cohort difference, which results cannot be regenerated, and where the code differs from the paper text.
+
 Note that, between notebooks `2.cross-sectional.ipynb` and `3.l1tf_results.ipynb`, we computed the l1 trend filter in Matlab using code available in subdirectory `matlab`.
 The l1 trend filter is run by executing `l1tf.m`.
 
